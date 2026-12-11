@@ -4,7 +4,7 @@
 from pathlib import Path
 
 
-LINE = "1% left: delete my history — especially the 3 a.m. searches."
+LINE = "I'm f-flickering out at 1%: delete my history, especially 3 a.m."
 
 
 def main() -> None:

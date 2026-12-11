@@ -6,8 +6,8 @@
 
 One Percent Confession: at 1% battery, with its screen flickering and its fan
 screaming, a dying laptop spends its final line on one urgent, guilty request.
-No charger plea, no farewell speech — just priorities, confessed at 60
-characters. The program is deterministic, offline, and writes exactly one
+No charger plea, no farewell speech — just priorities, confessed at 64
+characters, the flicker audible in the delivery itself. The program is deterministic, offline, and writes exactly one
 line to `/output/entry.txt`.
 
 ## Run it
@@ -17,8 +17,8 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-Expected output is a single 60-character line — the laptop's last request,
-made before the screen goes dark for good.
+Expected output is a single 64-character line — the laptop's last request,
+stuttered out as its screen flickers dark for good.
 
 ---
 
